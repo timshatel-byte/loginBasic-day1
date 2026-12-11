@@ -1,18 +1,22 @@
-# React + Vite
+# React Login Flow Demo
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A front-end practice project for registration, sign-in, and dashboard navigation built with React and Vite. This is a UI demo, not real authentication: it has no backend and stores demo accounts in the browser.
 
-Currently, two official plugins are available:
+> Use fake details and a throwaway password only. The demo stores passwords as plain text in browser local storage. Do not reuse or enter a real password.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Run locally
 
-## React Compiler
+Use Node.js 24 and npm. From the project folder:
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+```sh
+npm ci
+npm run dev
+```
 
-Note: This will impact Vite dev & build performances.
+Open the localhost URL printed by Vite. Register a fake account, sign in with it, and try returning to the landing view. Clear the site data to remove demo accounts and start over.
 
-## Expanding the ESLint configuration
+- `npm run build` bundles the front end.
+- `npm run lint` checks the project with ESLint.
+- [App.jsx](src/App.jsx) is the main view switcher; [pages](src/assets/pages/) contains the screens.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+There is no server-side verification or access control. For a separate backend example, see the [JWT authentication API](https://github.com/timshatel-byte/auth-system-jwt); this demo does not call that API.

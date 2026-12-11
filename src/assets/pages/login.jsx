@@ -34,6 +34,7 @@ function Login({ onNavigate, onLogin }) {
   return (
     <div className="register-container">
       <h2>Login</h2>
+      <p><strong>Demo only:</strong> Use a fake email and a throwaway password. This page saves demo passwords in your browser.</p>
 
       <form onSubmit={handleSubmit}>
         <input

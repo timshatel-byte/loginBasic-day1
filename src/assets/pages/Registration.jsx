@@ -47,6 +47,7 @@ function Registration({ onNavigate, onRegisterSuccesful }) {
   return (
     <div className="register-container">
       <h2>Create Account</h2>
+      <p><strong>Demo only:</strong> Use a fake email and a throwaway password. This page saves demo passwords in your browser.</p>
 
       <form onSubmit={handleSubmit}>
         <input name="name" placeholder="Full Name" value={formData.name} onChange={handleChange} required />
